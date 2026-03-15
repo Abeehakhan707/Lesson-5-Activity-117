@@ -1,0 +1,15 @@
+def computepower(x,y):
+    result = 1
+    while(Y>0):
+        if(Y%2==0):
+            x=x*x
+            y>>=1
+        else:
+            result=result*x
+            y=y-1
+    return result 
+
+x=int(input("Enter the value of x: ")) 
+y=int(input("Enter the value of y: "))
+
+print("Total :",computepower(x,y))
